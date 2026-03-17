@@ -83,8 +83,3 @@ $ npm install
 - [Node.js](https://nodejs.org/)
 - [Marked - a markdown parser](https://github.com/chjj/marked)
 
-## Contact
-
-- Website [youtube.com/c/lawblaze](https://youtube.com/c/lawblaze)
-- GitHub [@lawsonDaniel/Edie-Homepage](https://github.com/lawsonDaniel)
-- Twitter [@lawblaze4](https://twitter.com/lawblaz4)
